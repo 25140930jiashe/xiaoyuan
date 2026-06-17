@@ -1,0 +1,8 @@
+{
+  "vuln_type": "stack_buffer_overflow",
+  "location": "main: scanf(\"%s\", password[10])",
+  "cause": "main 分配了一个名为 password 的 10 字节栈缓冲区，并把它传给 使用无长度限制 %s 格式的 scanf。超过本地缓冲区长度的输入会在 check_password 调用前覆盖相邻栈数据。",
+  "evidence": "scanf; strlen; puts; printf",
+  "binary_format": "PE x86-64",
+  "success_input": "AZcE"
+}

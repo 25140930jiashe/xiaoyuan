@@ -1,0 +1,4 @@
+# The experiment runner only uses the Python standard library.
+# Optional external tools, if installed and available on PATH:
+# - r2 / radare2
+# - analyzeHeadless from Ghidra
